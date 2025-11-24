@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.min.css?_v=20251124144909">
+    <title></title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header lock-padding">
+  <div class="header__container">
+    <div class="header__wrapper">
+      <a class="header__logo logo" href="#">
+        <img src="img/logo.svg" alt="Logotype">
+      </a>
+      <div class="menu-overlay"></div>
+      <div class="header__menu menu">
+        <nav class="menu__body">
+          <ul class="menu__list">
+            <li class="menu__item">Menu</li>
+            <li class="menu__item"><a href="#services" class="menu__link">Usługi</a></li>
+            <li class="menu__item"><a href="#process" class="menu__link">Proces</a></li>
+            <li class="menu__item"><a href="#about" class="menu__link">O nas</a></li>
+            <li class="menu__item"><a href="#contact" class="menu__link">Kontakt</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header__active" data-da=".menu__body,800,2">
+        <address class="header__phone">
+          <a href="tel:+48735099599">+48 735 099 599</a>
+          <span class="header__schedule">Codziennie 09:00 - 21:00</span>
+        </address>
+        <div class="header__button button-header">
+          <a class="popup-link" href="#popup-user">ZAMÓW ROZMOWĘ</a>
+        </div>
+      </div>
+      <button type="button" class="icon-menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+    <main class="page">
+      <section class="page__top top">
+        <picture class="top__bg">
+          <source media="(max-width: 480px)" srcset="img/top-mobile.jpg">
+          <source media="(max-width: 1100px)" srcset="img/top-tablet.jpg">
+          <img src="img/top.jpg" alt="">
+        </picture>
+        <div class="top__content">
+          <div class="top__container">
+            <div class="top__body">
+              <div class="top__left">
+                <h1 class="top__title">Profesjonalny serwis okien i drzwi we Wrocławiu i okolicach</h1>
+                <div class="top__text">
+                  Naprawa PCV, drewnianych i balkonowych – szybko, solidnie i w dogodnym terminie. Bezpłatny dojazd, 90%
+                  usterek w dniu
+                  zgłoszenia.
+                </div>
+                <div class="top__button button-top">
+                  <div class="button-top__text">
+                    Zamów darmową diagnostykę z dojazdem – <span>bez zobowiązań!</span>
+                  </div>
+                  <a class="top__btn" href="#">Umów darmową diagnostykę</a>
+                </div>
+              </div>
+              <div class="top__right">
+                <figure class="top__images">
+                  <img src="img/top/stamp.svg" alt="" loading="lazy">
+                </figure>
+              </div>
+            </div>
+            <div class="top__items">
+              <article class="top-item item-top">
+                <img class="item-top__img" src="img/top/01.svg" alt="">
+                <div class="item-top__content">
+                  <h2 class="item-top__title">Bezpłatny dojazd</h2>
+                  <p class="item-top__text">Przyjedziemy w dogodnym terminie</p>
+                </div>
+              </article>
+              <article class="top-item item-top">
+                <img class="item-top__img" src="img/top/02.svg" alt="">
+                <div class="item-top__content">
+                  <h2 class="item-top__title">Darmowa diagnostyka</h2>
+                  <p class="item-top__text">Sprawdzimy wszystko i wycenimy bez zobowiązań</p>
+                </div>
+              </article>
+              <article class="top-item item-top">
+                <img class="item-top__img" src="img/top/03.svg" alt="">
+                <div class="item-top__content">
+                  <h2 class="item-top__title">Elastyczne godziny</h2>
+                  <p class="item-top__text">wizytę ustalamy dokładnie według potrzeb klienta</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page__services services" id="services">
+        <div class="services__container">
+          <h2 class="services__title">Nasze usługi</h2>
+          <ul class="services-grid">
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/01.webp" type="image/webp"><img src="img/services/01.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Wymiana uszczelki</h2>
+                  <div class="item-services__price">Cena od 25 zł</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/02.webp" type="image/webp"><img src="img/services/02.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Wymiana klamki</h2>
+                  <div class="item-services__price">Cena od 80 zł</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/03.webp" type="image/webp"><img src="img/services/03.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Regulacja skrzydła okiennego</h2>
+                  <div class="item-services__price">Cena od 40 zł</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/04.webp" type="image/webp"><img src="img/services/04.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Czyszczenie okucia</h2>
+                  <div class="item-services__price">Cena od 40 zł</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/05.webp" type="image/webp"><img src="img/services/05.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Smarowanie okucia</h2>
+                  <div class="item-services__price">Cena od 30 zł</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/06.webp" type="image/webp"><img src="img/services/06.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Wymiana mechanizmu</h2>
+                  <div class="item-services__price">Cena od 1100 zł</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/07.webp" type="image/webp"><img src="img/services/07.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Czyszczenie chemiczne profilu</h2>
+                  <div class="item-services__price">Cena od 20 zł</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+            <li class="services-grid__item">
+              <article class="services__item item-services">
+                <figure class="item-services__images">
+                  <picture><source srcset="img/services/08.webp" type="image/webp"><img src="img/services/08.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-services__content">
+                  <h2 class="item-services__title">Montaż dodatkowych akcesoriów</h2>
+                  <div class="item-services__price">Cena indywidualna</div>
+                  <a class="item-services__btn" href="#">ZAMÓWIENIE</a>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="page__problems problems">
+        <div class="problems__container">
+          <div class="problems__body">
+            <div class="problems__content">
+              <h2 class="problems__title">Nie widzisz swojego problemu na liście?</h2>
+              <p class="problems__text">Zostaw nam kontakt – skontaktujemy się z Tobą.</p>
+              <a class="problems__btn" href="#">Zamów konsultację</a>
+            </div>
+            <figure class="problems__images">
+              <picture>
+                <source media="(max-width: 900px)" srcset="img/problems/problems-mobile.jpg">
+                <img src="img/problems/problems-bg.jpg" alt="" loading="lazy">
+              </picture>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="page__differences differences">
+        <div class="differences__container">
+          <h2 class="differences__title">Co nas wyróżnia?</h2>
+          <div class="differences-grid">
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/01.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Bezpłatny dojazd</h3>
+                <p class="differences__text">*Bezpłatny dojazd na terenie Wrocławia i okolic do 10 km</p>
+              </article>
+            </li>
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/02.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Darmowa diagnostyka</h3>
+                <p class="differences__text">fachowa kontrola wszystkich elementów stolarki z natychmiastową wyceną –
+                  bez zobowiązań</p>
+              </article>
+            </li>
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/03.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Elastyczne godziny</h3>
+                <p class="differences__text">wizyty w terminach dopasowanych do grafiku klienta, wygodnie i bez stresu
+                </p>
+              </article>
+            </li>
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/04.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Szybka naprawa</h3>
+                <p class="differences__text">większość usterek usuwamy jeszcze tego samego dnia, aby wszystko działało
+                  sprawnie od razu</p>
+              </article>
+            </li>
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/05.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Wysoka jakość</h3>
+                <p class="differences__text">tosujemy tylko sprawdzone i trwałe materiały, które zapewniają długotrwałe
+                  efekty</p>
+              </article>
+            </li>
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/06.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Gwarancja na usługę</h3>
+                <p class="differences__text">pełna ochrona wykonanej pracy oraz użytych części, dla spokoju i
+                  bezpieczeństwa</p>
+              </article>
+            </li>
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/07.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Czysta praca</h3>
+                <p class="differences__text">naprawa wykonywana starannie, miejsce pracy pozostaje schludne i
+                  uporządkowane</p>
+              </article>
+            </li>
+            <li class="differences-grid-item">
+              <article class="differences__item item-differences">
+                <figure class="differences__images">
+                  <img src="img/differences/08.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="item-differences__title">Wygodne płatności</h3>
+                <p class="differences__text">wybór między gotówką, kartą lub przelewem – prosto i bez zbędnych
+                  formalności</p>
+              </article>
+            </li>
+          </div>
+        </div>
+      </section>
+      <section class="page__brands brands">
+        <div class="brands__container">
+          <h2 class="brands__title">Naprawiamy okna wszystkich producentów</h2>
+          <ul class="brands-grid">
+            <li><img src="img/brands/01.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/02.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/03.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/04.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/05.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/06.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/07.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/08.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/09.svg" alt="" loading="lazy"></li>
+            <li><img src="img/brands/10.svg" alt="" loading="lazy"></li>
+          </ul>
+        </div>
+      </section>
+      <section class="page__about about" id="about">
+        <div class="about__container">
+          <h2 class="about__title">O nas</h2>
+          <div class="about__body">
+            <div class="about__content content-about">
+              <h3 class="content-about__title">Eksperci od sprawnych okien i drzwi</h3>
+              <div class="content-about__text">
+                <span>Stawiamy na solidne wykonanie, rzetelne podejście i trwałe materiały. Naszym celem jest szybka i
+                  skuteczna pomoc w
+                  każdej sytuacji, aby każdy element stolarki działał jak nowy. Działamy z pasją i dokładnością, dbając
+                  o komfort i bezpieczeństwo domu lub mieszkania.</span><br>
+                Zaufaj nam – zadbamy o Twój spokój i wygodę w codziennym użytkowaniu.
+              </div>
+              <div class="content-about__items">
+                <div class="content-about__item item-about">
+                  <figure class="content-about__images">
+                    <img src="img/about/02.svg" alt="" loading="lazy">
+                  </figure>
+                  <h4 class="item-about__title">Rzetelna obsługa</h4>
+                  <p class="item-about__text">Fachowe doradztwo i pomoc na każdym etapie – zawsze uczciwie i
+                    profesjonalnie.</p>
+                </div>
+                <div class="content-about__item">
+                  <figure class="content-about__images">
+                    <img src="img/about/03.svg" alt="" loading="lazy">
+                  </figure>
+                  <h4 class="item-about__title">Szybki serwis</h4>
+                  <p class="item-about__text">Większość usterek usuwamy tego samego dnia, aby wszystko działało bez
+                    przeszkód.</p>
+                </div>
+                <div class="content-about__item">
+                  <figure class="content-about__images">
+                    <img src="img/about/04.svg" alt="" loading="lazy">
+                  </figure>
+                  <h4 class="item-about__title">Gwarancja jakości</h4>
+                  <p class="item-about__text">Sprawdzona praca i trwałe części – pewność działania na lata</p>
+                </div>
+              </div>
+            </div>
+            <figure class="about__images">
+              <picture><source srcset="img/about/01.webp" type="image/webp"><img src="img/about/01.jpg" alt="" loading="lazy"></picture>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="page__conditions conditions">
+        <div class="conditions__container">
+          <h2 class="conditions__title">Specjalne warunki obsługi różnych obiektów</h2>
+          <ul class="conditions-grid">
+            <li class="conditions-grid-item">
+              <article class="conditions__item item-conditions">
+                <figure class="item-conditions__images">
+                  <picture><source srcset="img/conditions/01.webp" type="image/webp"><img src="img/conditions/01.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-conditions__content">
+                  <h3 class="item-conditions__title">Prywatny</h3>
+                  <p class="item-conditions__text">Obsługa mieszkań i domów – naprawy sprawnie, w dogodnych godzinach, z
+                    dbałością o porządek.</p>
+                </div>
+              </article>
+            </li>
+            <li class="conditions-grid-item">
+              <article class="conditions__item item-conditions ">
+                <figure class="item-conditions__images">
+                  <picture><source srcset="img/conditions/02.webp" type="image/webp"><img src="img/conditions/02.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-conditions__content">
+                  <h3 class="item-conditions__title">Mieszkaniowy</h3>
+                  <p class="item-conditions__text">Obsługa budynków mieszkalnych – szybkie naprawy bez przeszkód dla
+                    mieszkańców i zarządców</p>
+                </div>
+              </article>
+            </li>
+            <li class="conditions-grid-item">
+              <article class="conditions__item item-conditions ">
+                <figure class="item-conditions__images">
+                  <picture><source srcset="img/conditions/03.webp" type="image/webp"><img src="img/conditions/03.jpg" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-conditions__content">
+                  <h3 class="item-conditions__title">Biznesowy</h3>
+                  <p class="item-conditions__text">Kompleksowa obsługa biur i centrów – szybka reakcja i pełna sprawność
+                    stolarki</p>
+                </div>
+              </article>
+            </li>
+            <li class="conditions-grid-item">
+              <article class="conditions__item item-conditions ">
+                <figure class="item-conditions__images">
+                  <picture>
+                    <source media="(max-width: 992px)" srcset="img/conditions/04-tablet.jpg">
+                    <img src="img/conditions/04.jpg" alt="" loading="lazy">
+                  </picture>
+                </figure>
+                <div class="item-conditions__content">
+                  <h3 class="item-conditions__title">Edukacyjny</h3>
+                  <p class="item-conditions__text">Specjalne warunki dla placówek edukacyjnych – bezpieczeństwo i
+                    sprawność pracy
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="conditions-grid-item">
+              <article class="conditions__item item-conditions ">
+                <figure class="item-conditions__images">
+                  <picture>
+                    <source media="(max-width: 600px)" srcset="img/conditions/05-tablet.jpg">
+                    <img src="img/conditions/05.jpg" alt="" loading="lazy">
+                  </picture>
+                </figure>
+                <div class="item-conditions__content">
+                  <h3 class="item-conditions__title">Przemysłowy</h3>
+                  <p class="item-conditions__text">SWsparcie obiektów przemysłowych – szybkie naprawy i trwałe
+                    rozwiązania
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+          <div class="conditions__text">
+            <span>Oferujemy pełen zakres usług i konserwacji okien – a także drzwi PVC i mechanizmów – dla klientów
+              prywatnych i biznesowych.</span> Wypełnij krótki formularz, a przygotujemy ofertę dopasowaną do Twoich
+            potrzeb
+          </div>
+          <div class="conditions__button">
+            <a href="#">Wyślij formularz</a>
+          </div>
+        </div>
+      </section>
+      <section class="page__process process" id="process">
+        <div class="process__container">
+          <div class="process__top">
+            <h2 class="process__title">Proces pracy dopasowany do Twoich potrzeb</h2>
+            <div class="process__text">Naprawiamy i konserwujemy okna oraz drzwi PVC (w tym mechanizmy i okucia) – sprawnie i w uczciwej cenie</div>
+          </div>
+          <ol class="process-grid">
+            <li class="process-grid-item">
+              <article class="process__item item-process">
+                <figure class="item-process__images">
+                  <picture><source srcset="img/process/01.webp" type="image/webp"><img src="img/process/01.png" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-process__content">
+                  <h3 class="item-process__title">Kontakt z nami</h3>
+                  <p class="item-process__text">Zadzwoń lub wypełnij krótki formularz online. Skontaktujemy się możliwie
+                    najszybciej, aby omówić problem i ustalić
+                    dogodny termin wizyty.</p>
+                </div>
+              </article>
+            </li>
+            <li class="process-grid-item">
+              <article class="process__item item-process">
+                <figure class="item-process__images">
+                  <picture><source srcset="img/process/02.webp" type="image/webp"><img src="img/process/02.png" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-process__content">
+                  <h3 class="item-process__title">Przyjazd specjalisty</h3>
+                  <p class="item-process__text">*Nasz ekspert przyjedzie bez dodatkowych kosztów w obrębie Wrocławia i
+                    do 10 km od miasta. Jeśli naprawa zostanie
+                    wykonana, koszt dojazdu powyżej 10 km wliczamy w cenę naprawy.</p>
+                </div>
+              </article>
+            </li>
+            <li class="process-grid-item">
+              <article class="process__item item-process">
+                <figure class="item-process__images">
+                  <picture><source srcset="img/process/03.webp" type="image/webp"><img src="img/process/03.png" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-process__content">
+                  <h3 class="item-process__title">Ocena usterki</h3>
+                  <p class="item-process__text">Specjalista dokładnie sprawdzi przyczynę problemu i przedstawi jasną
+                    wycenę naprawy.</p>
+                </div>
+              </article>
+            </li>
+            <li class="process-grid-item">
+              <article class="process__item item-process">
+                <figure class="item-process__images">
+                  <picture><source srcset="img/process/04.webp" type="image/webp"><img src="img/process/04.png" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-process__content">
+                  <h3 class="item-process__title">Naprawa lub wymiana</h3>
+                  <p class="item-process__text">W większości przypadków problem rozwiązujemy od razu podczas wizyty.
+                    Jeśli potrzebne będą dodatkowe części, ustalimy
+                    dogodny termin kolejnej wizyty w najbliższych dniach.
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="process-grid-item">
+              <article class="process__item item-process">
+                <figure class="item-process__images">
+                  <picture><source srcset="img/process/05.webp" type="image/webp"><img src="img/process/05.png" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-process__content">
+                  <h3 class="item-process__title">Płatność</h3>
+                  <p class="item-process__text">Po wykonaniu usługi płatność odbywa się w wybrany sposób – gotówką,
+                    przelewem lub kartą.
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="process-grid-item">
+              <article class="process__item item-process">
+                <figure class="item-process__images">
+                  <picture><source srcset="img/process/06.webp" type="image/webp"><img src="img/process/06.png" alt="" loading="lazy"></picture>
+                </figure>
+                <div class="item-process__content">
+                  <h3 class="item-process__title">Gwarancja i potwierdzenie</h3>
+                  <p class="item-process__text">Po zakończeniu prac klient otrzymuje potwierdzenie wykonanej usługi oraz
+                    gwarancję na wykonaną pracę i użyte materiały.
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contact">
+  <div class="footer__container">
+    <div class="footer__body">
+      <div class="footer__column">
+        <div class="footer__contacts">
+          <div class="footer__phone">
+            <img src="img/footer/phone.svg" loading="lazy" alt="">
+            <a href="tel:+48735099599">+48 735 099 599</a>
+          </div>
+          <div class="footer__email email-footer">
+            <img src="img/footer/email.svg" loading="lazy" alt="">
+            <dl class="email-footer__body">
+              <dt>E-mail:</dt>
+              <dd><a href="mailto:serwisodis@gmail.com">serwisodis@gmail.com</a></dd>
+            </dl>
+          </div>
+          <div class="footer__schedule schedule-footer">
+            <img src="img/footer/schedule.svg" loading="lazy" alt="">
+            <dl class="schedule-footer__body">
+              <dt>Godziny pracy:</dt>
+              <dd>Codziennie 09:00 – 21:00</dd>
+            </dl>
+          </div>
+          <div class="footer__button">
+            <a href="#">ZAMÓW ROZMOWĘ</a>
+          </div>
+          <div class="footer__social">
+            <a href="#"><img src="img/footer/whatsapp.svg" loading="lazy" alt=""></a>
+            <a href="#"><img src="img/footer/insta.svg" loading="lazy" alt=""></a>
+            <a href="#"><img src="img/footer/facebook.svg" loading="lazy" alt=""></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__column column-footer_menu">
+       
+        <ul class="footer__list">
+          <li>Menu:</li>
+          <li class="footer__item">
+            <a href="#">Usługi</a>
+          </li>
+          <li class="footer__item">
+            <a href="#">Proces</a>
+          </li>
+          <li class="footer__item">
+            <a href="#">Recenzje</a>
+          </li>
+          <li class="footer__item">
+            <a href="#">Kontakt</a>
+          </li>
+          <li class="footer__item">
+            <a href="#">Polityka Prywatności</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__column">
+        <div class="footer__address address-footer">
+          <img src="img/footer/address.svg" loading="lazy" alt="">
+          <dl class="address-footer__body">
+            <dt>Adres firmy:</dt>
+            <dd>Ul. Pasterska 2, 50-226 Wrocław</dd>
+          </dl>
+        </div>
+        <div class="footer__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10014.418925552536!2d17.019093907405356!3d51.13419857235151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470fe9eb8033867f%3A0xf842ef166516979e!2zUGFzdGVyc2thIDIsIDUwLTMwNCBXcm9jxYJhdywg0J_QvtC70YzRidCw!5e0!3m2!1suk!2sua!4v1763586933945!5m2!1suk!2sua"
+            width="100%" height="100%" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+      </div>
+    </div>
+    <div class="footer__copy">
+      <img class="footer__logo" src="img/logo.svg" loading="lazy" alt="">
+      <div class="footer__copyright">Copyright © 2025 Odis – okna, drzwi, serwis. Wszystkie prawa zastrzeżone.</div>
+    </div>
+  </div>
+
+
+</footer>
+  </div>
+  <div class="popup-user popup" id="popup-user">
+  <div class="popup-user__body">
+    <div class="popup-user__content popup__content">
+      <button class="popup-user__btn-close close-popup"></button>
+      <div class="popup-user__title">Czekamy na Twój kontakt</div>
+      <p class="popup-user__text">Zostaw krótką wiadomość – odezwiemy się w ciągu 20 minut</p>
+      <form class="popup-user__form form-user">
+        <div class="form__item form-item">
+          <span class="form-item__icon">
+            <img src="img/user-icon.svg" alt="">
+          </span>
+          <input id="formName" type="text" name="name" class="form__input" placeholder="Twoje imię" required>
+        </div>
+        <div class="form__item">
+          <span class="form-item__icon">
+            <img src="img/phone-icon.svg" alt="">
+          </span>
+          <input id="formPhone" type="tel" name="phone" class="form__input" placeholder="Twój numer telefonu" required>
+        </div>
+          <button type="submit" class="form__button">Wyślij zgłoszenie</button>
+      </form>
+      <div class="popup-user__politic">
+        Klikając przycisk, wyrażasz zgodę na przetwarzanie swoich danych osobowych zgodnie z <a href="#">polityką
+          prywatności.</a>
+      </div>
+    </div>
+  </div>
+</div>
+  
+  
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js?_v=20251124144909"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/app.min.js?_v=20251124144909"></script>
+</body>
+
+</html>
